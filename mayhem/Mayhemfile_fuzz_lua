@@ -1,0 +1,11 @@
+project: savantenvs/WickedEngine
+target: fuzz_lua
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lua/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_lua
+    libfuzzer: true
+    timeout: 10

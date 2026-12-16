@@ -1,0 +1,11 @@
+project: savantenvs/WickedEngine
+target: fuzz_wiscene
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wiscene/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_wiscene
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<section name="Main" hint="h">
+<entry id="0">Start</entry>
+<entry id="7" hint="x">Quit</entry>
+<section name="Options"><entry id="1">Volume</entry></section>
+</section>
